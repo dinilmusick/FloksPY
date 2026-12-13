@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrst-armada-flokspy"
+version = "0.1.0"
+description = "ULTRST-Armada reusable UI components built on FrnlPY and KloksPY (Skipo ecosystem)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "ultrst-armada-frnlpy @ git+https://github.com/dinilmusick/FrnlPY.git",
+    "ultrst-armada-klokspy @ git+https://github.com/dinilmusick/KloksPY.git",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
